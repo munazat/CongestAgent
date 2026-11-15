@@ -1,0 +1,97 @@
+{
+  "disclosed_limitation": "Phase 2 Step 9 specifies 10 seeds per configuration with a Shapiro-Wilk normality check deciding between a paired t-test and Wilcoxon signed-rank, Holm-corrected across comparisons. This repo has 3 paired trials per comparison, not 10. Shapiro-Wilk is not meaningful at n=3. Both tests are reported below for transparency; neither should be presented as fulfilling the full statistical protocol Phase 2 promised.",
+  "multiple_comparison_correction": "Holm-Bonferroni adjusted p-values are reported separately for the paired t-test family and the Wilcoxon signed-rank family. Undefined tests are excluded from that test family.",
+  "comparisons": [
+    {
+      "comparison": "B1 vs CongestAgent (avg RTT, ms)",
+      "n": 3,
+      "b1": [
+        293.71,
+        294.62,
+        295.97
+      ],
+      "congestagent": [
+        45.13,
+        44.52,
+        43.94
+      ],
+      "paired_differences": [
+        248.57999999999998,
+        250.1,
+        252.03000000000003
+      ],
+      "paired_t_test": {
+        "t_statistic": 250.6701,
+        "p_value": 1.6e-05,
+        "holm_adjusted_p_value": 3.2e-05
+      },
+      "wilcoxon_signed_rank": {
+        "statistic": 0.0,
+        "p_value": 0.25,
+        "holm_adjusted_p_value": 0.75
+      },
+      "cohens_d_approx": 275.7411
+    },
+    {
+      "comparison": "Threshold-baseline vs CongestAgent (avg RTT, ms)",
+      "n": 3,
+      "threshold": [
+        46.38,
+        45.69,
+        45.1
+      ],
+      "congestagent": [
+        45.13,
+        44.52,
+        43.94
+      ],
+      "paired_differences": [
+        1.25,
+        1.1699999999999946,
+        1.1600000000000037
+      ],
+      "paired_t_test": {
+        "t_statistic": 41.9007,
+        "p_value": 0.000569,
+        "holm_adjusted_p_value": 0.000569
+      },
+      "wilcoxon_signed_rank": {
+        "statistic": 0.0,
+        "p_value": 0.25,
+        "holm_adjusted_p_value": 0.75
+      },
+      "cohens_d_approx": 1.9301
+    },
+    {
+      "comparison": "Threshold-baseline vs CongestAgent (switch time, s)",
+      "n": 3,
+      "threshold": [
+        2.45,
+        2.44,
+        2.43
+      ],
+      "congestagent": [
+        2.45,
+        2.44,
+        2.43
+      ],
+      "paired_differences": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_t_test": {
+        "t_statistic": null,
+        "p_value": null,
+        "holm_adjusted_p_value": null,
+        "note": "Undefined because all paired differences are zero."
+      },
+      "wilcoxon_signed_rank": {
+        "statistic": 0.0,
+        "p_value": 1.0,
+        "holm_adjusted_p_value": 1.0
+      },
+      "cohens_d_approx": 0.0
+    }
+  ]
+}
