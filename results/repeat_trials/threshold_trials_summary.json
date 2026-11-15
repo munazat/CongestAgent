@@ -1,0 +1,82 @@
+{
+  "started_at_epoch": 1794759002.0451155,
+  "trials_requested": 3,
+  "threshold_ms": 100.0,
+  "consecutive_samples_required": 2,
+  "trial_duration_s": 15,
+  "offered_rates_mbps": [
+    7.6,
+    8.0,
+    8.4
+  ],
+  "degradation_loss_pct": 6.0,
+  "congestion_trials": [
+    {
+      "trial": 1,
+      "offered_mbps": 7.6,
+      "mode": "threshold",
+      "switch_time_s": 2.45,
+      "avg_rtt_ms": 46.38,
+      "n_samples": 18,
+      "final_path": "B"
+    },
+    {
+      "trial": 2,
+      "offered_mbps": 8.0,
+      "mode": "threshold",
+      "switch_time_s": 2.44,
+      "avg_rtt_ms": 45.69,
+      "n_samples": 18,
+      "final_path": "B"
+    },
+    {
+      "trial": 3,
+      "offered_mbps": 8.4,
+      "mode": "threshold",
+      "switch_time_s": 2.43,
+      "avg_rtt_ms": 45.1,
+      "n_samples": 18,
+      "final_path": "B"
+    }
+  ],
+  "degradation_trials": [
+    {
+      "trial": 1,
+      "switched": false,
+      "switch_time_s": null,
+      "samples": 17,
+      "prediction_log": "degtest_threshold_r01_log.json"
+    },
+    {
+      "trial": 2,
+      "switched": false,
+      "switch_time_s": null,
+      "samples": 19,
+      "prediction_log": "degtest_threshold_r02_log.json"
+    },
+    {
+      "trial": 3,
+      "switched": false,
+      "switch_time_s": null,
+      "samples": 17,
+      "prediction_log": "degtest_threshold_r03_log.json"
+    }
+  ],
+  "summary": {
+    "avg_rtt_ms": {
+      "n": 3,
+      "mean": 45.7233,
+      "std_sample": 0.6407,
+      "min": 45.1,
+      "max": 46.38
+    },
+    "switch_time_s": {
+      "n": 3,
+      "mean": 2.44,
+      "std_sample": 0.01,
+      "min": 2.43,
+      "max": 2.45
+    },
+    "false_switches": 0
+  }
+}

@@ -8,9 +8,14 @@ CongestAgent is a Mininet prototype that tests whether network telemetry can dis
 - **Three-class classifier:** 1.00 precision, recall, and F1 for each class on 30 held-out windows (10 per class). The split holds out one run per scenario. This is a small evaluation and should not be presented as proof of general performance.
 - **Temporal-feature ablation:** Removing the four temporal/delta features kept Macro F1 at 1.00 on the same 30 held-out windows. This shows no measurable change on this split, not that temporal features cannot help on other data.
 - **Congestion routing comparison:** Three paired trials recorded mean sampled RTT of 294.77 ms (sample SD 1.14) for static B1 and 44.53 ms (sample SD 0.60) for CongestAgent, with mean decision-to-switch time of 2.44 s (sample SD 0.01).
-- **Degradation checks:** Three existing three-class trials had no congestion prediction streak or path change. The separate binary ablation has five archived trial records; all show no false reroute, with 17–19 observed prediction windows per trial.
+- **Fixed-RTT baseline:** Across three congestion trials, mean RTT was 45.72 ms (sample SD 0.64) and mean switch time was 2.44 s (sample SD 0.01). It had zero false switches in three 6% packet-loss trials.
+- **Degradation checks:** The three-class classifier also had no congestion prediction streak or path change in its three 6% packet-loss trials. The separate binary ablation has five archived trial records; all show no false reroute, with 17–19 observed prediction windows per trial.
 
-These are prototype-scale observations. The ablation model is trained on normal and congestion only; it has no degradation output class. In the degradation trials it predicted normal throughout, which avoided a false congestion reroute but does not mean the binary model identified degradation as a class.
+These are prototype-scale observations. The fixed-RTT baseline's mean RTT was about 1.19 ms higher than CongestAgent's across three trials, so these results do not establish an ML advantage. Both methods avoided switches in the tested packet-loss condition. The ablation model is trained on normal and congestion only; it has no degradation output class. In the degradation trials it predicted normal throughout, which avoided a false congestion reroute but does not mean the binary model identified degradation as a class.
+
+## Data provenance
+
+The current classifier dataset (`data/processed/dataset_v2.csv`) contains 179 windows from 18 real Mininet collection runs using generated UDP traffic. These runs were collected in the later Claude-assisted workflow. They are not the roughly 1,800-row dataset described in the original partner ZIP; that earlier dataset is not the dataset used for the current classifier results. Ablation training and the temporal-feature comparison reuse the 179-window dataset and do not create new traffic samples. The fixed-threshold trial files are from a separate live Ubuntu run.
 
 ## Repository contents
 
@@ -27,6 +32,8 @@ results/
 reports/                  Experiment status, findings, and limitations
 src/congestagent/          Collection, training, plotting, and experiment scripts
 ```
+
+The compact results workbook is `reports/Experimental_Results.xlsx`. Raw trial traces and machine-readable summaries remain under `results/`.
 
 ## Environment
 
@@ -75,7 +82,7 @@ sudo .venv/bin/python src/congestagent/run_ablation.py
 sudo .venv/bin/python src/congestagent/repeat_threshold_trials.py
 ```
 
-The fixed-RTT baseline uses no classifier for its decision: it switches once after two consecutive ping RTT samples exceed the fixed 100 ms threshold. The repeat runner performs three 15-second congestion trials at the same offered rates as B1/CongestAgent (7.6, 8.0, and 8.4 Mbps), plus three 6% packet-loss checks for false switches. The summary is written to `results/repeat_trials/threshold_trials_summary.json`; detailed logs use the `threshold` filename prefix.
+The fixed-RTT baseline uses no classifier for its decision: it switches once after two consecutive ping RTT samples exceed the fixed 100 ms threshold. The repeat runner performs three 15-second congestion trials at the same offered rates as B1/CongestAgent (7.6, 8.0, and 8.4 Mbps), plus three 6% packet-loss checks for false switches. The committed summary is `results/repeat_trials/threshold_trials_summary.json`; detailed traces and traffic logs use the `threshold` filename prefix.
 
 The no-degradation-class ablation writes a separate binary model under `models/` and its result files under `results/ablation/`. It leaves the three-class model unchanged. Data collection can be run with `sudo .venv/bin/python src/congestagent/batch_collect.py 6`; this writes into existing run-ID folders, so back up the current raw data before collecting again.
 
@@ -83,6 +90,8 @@ The no-degradation-class ablation writes a separate binary model under `models/`
 
 - The path-change experiment stops the UDP generator on Path A and starts a new generator on Path B. It does not migrate an ongoing flow with OpenFlow.
 - The interrupted CongestAgent runs do not contain complete Path A iperf outputs, so the saved trials do not support a paired throughput claim.
+- The threshold-baseline Path A iperf clients were also stopped at the switch and produced empty output files. Its comparison is based on sampled RTT and switching behavior, not paired throughput.
+- Under the tested 6% packet-loss condition, threshold-baseline ping RTT stayed below 1.30 ms, far below the 100 ms trigger. The zero false-switch result is specific to this condition.
 - Labels in the current dataset come from the configured experiment scenario. Backlog and qdisc counters are not classifier inputs. RTT values can be forward-filled in preprocessing, so missing raw RTT samples should be disclosed.
 - The current prototype does not evaluate a full NSFNET SDN controller, CUBIC/BBR fairness, PPO/DQN baselines, or OpenFlow control overhead. Do not claim these as completed results.
 

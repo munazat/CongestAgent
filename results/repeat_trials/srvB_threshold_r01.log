@@ -1,0 +1,21 @@
+-----------------------------------------------------------
+Server listening on 5402 (test #1)
+-----------------------------------------------------------
+Accepted connection from 10.0.2.1, port 53562
+[  6] local 10.0.2.2 port 5402 connected to 10.0.2.1 port 45186
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  6]   0.00-1.00   sec   928 KBytes  7.60 Mbits/sec  0.005 ms  0/656 (0%)  
+[  6]   1.00-2.00   sec   928 KBytes  7.60 Mbits/sec  0.000 ms  0/656 (0%)  
+[  6]   2.00-3.00   sec   928 KBytes  7.60 Mbits/sec  0.003 ms  0/656 (0%)  
+[  6]   3.00-4.00   sec   928 KBytes  7.60 Mbits/sec  0.003 ms  0/656 (0%)  
+[  6]   4.00-5.00   sec   928 KBytes  7.60 Mbits/sec  0.003 ms  0/656 (0%)  
+[  6]   5.00-6.00   sec   928 KBytes  7.60 Mbits/sec  0.009 ms  0/656 (0%)  
+[  6]   6.00-7.00   sec   928 KBytes  7.60 Mbits/sec  0.010 ms  0/656 (0%)  
+[  6]   7.00-8.00   sec   929 KBytes  7.61 Mbits/sec  0.002 ms  0/657 (0%)  
+[  6]   8.00-9.00   sec   928 KBytes  7.60 Mbits/sec  0.002 ms  0/656 (0%)  
+[  6]   9.00-10.00  sec   928 KBytes  7.60 Mbits/sec  0.002 ms  0/656 (0%)  
+[  6]  10.00-11.00  sec   928 KBytes  7.60 Mbits/sec  0.007 ms  0/656 (0%)  
+[  6]  11.00-12.00  sec   928 KBytes  7.60 Mbits/sec  0.003 ms  0/656 (0%)  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  6]   0.00-12.00  sec  10.9 MBytes  7.60 Mbits/sec  0.003 ms  0/7873 (0%)  receiver
