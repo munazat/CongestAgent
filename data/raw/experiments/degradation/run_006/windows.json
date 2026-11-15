@@ -1,0 +1,122 @@
+[
+  {
+    "scenario": "degradation",
+    "run_id": 6,
+    "window_start": 5,
+    "offered_rate_mbps": 1.2742,
+    "traffic_packets": 110,
+    "avg_rtt_ms": 0.2722,
+    "ping_samples": 5,
+    "backlog_bytes": 0,
+    "overlimits": 0,
+    "path": "A"
+  },
+  {
+    "scenario": "degradation",
+    "run_id": 6,
+    "window_start": 6,
+    "offered_rate_mbps": 1.2858,
+    "traffic_packets": 111,
+    "avg_rtt_ms": 1.2123,
+    "ping_samples": 3,
+    "backlog_bytes": 0,
+    "overlimits": 0,
+    "path": "A"
+  },
+  {
+    "scenario": "degradation",
+    "run_id": 6,
+    "window_start": 7,
+    "offered_rate_mbps": 1.2742,
+    "traffic_packets": 110,
+    "avg_rtt_ms": 0.164,
+    "ping_samples": 1,
+    "backlog_bytes": 0,
+    "overlimits": 0,
+    "path": "A"
+  },
+  {
+    "scenario": "degradation",
+    "run_id": 6,
+    "window_start": 8,
+    "offered_rate_mbps": 1.2858,
+    "traffic_packets": 111,
+    "avg_rtt_ms": 0.311,
+    "ping_samples": 5,
+    "backlog_bytes": 0,
+    "overlimits": 0,
+    "path": "A"
+  },
+  {
+    "scenario": "degradation",
+    "run_id": 6,
+    "window_start": 9,
+    "offered_rate_mbps": 1.2742,
+    "traffic_packets": 110,
+    "avg_rtt_ms": 0.1345,
+    "ping_samples": 4,
+    "backlog_bytes": 0,
+    "overlimits": 0,
+    "path": "A"
+  },
+  {
+    "scenario": "degradation",
+    "run_id": 6,
+    "window_start": 10,
+    "offered_rate_mbps": 1.2858,
+    "traffic_packets": 111,
+    "avg_rtt_ms": 0.199,
+    "ping_samples": 4,
+    "backlog_bytes": 0,
+    "overlimits": 0,
+    "path": "A"
+  },
+  {
+    "scenario": "degradation",
+    "run_id": 6,
+    "window_start": 11,
+    "offered_rate_mbps": 1.2742,
+    "traffic_packets": 110,
+    "avg_rtt_ms": "",
+    "ping_samples": 0,
+    "backlog_bytes": 0,
+    "overlimits": 0,
+    "path": "A"
+  },
+  {
+    "scenario": "degradation",
+    "run_id": 6,
+    "window_start": 12,
+    "offered_rate_mbps": 1.2858,
+    "traffic_packets": 111,
+    "avg_rtt_ms": 0.1234,
+    "ping_samples": 5,
+    "backlog_bytes": 0,
+    "overlimits": 0,
+    "path": "A"
+  },
+  {
+    "scenario": "degradation",
+    "run_id": 6,
+    "window_start": 13,
+    "offered_rate_mbps": 1.2742,
+    "traffic_packets": 110,
+    "avg_rtt_ms": 0.1222,
+    "ping_samples": 4,
+    "backlog_bytes": 0,
+    "overlimits": 0,
+    "path": "A"
+  },
+  {
+    "scenario": "degradation",
+    "run_id": 6,
+    "window_start": 14,
+    "offered_rate_mbps": 1.2854,
+    "traffic_packets": 111,
+    "avg_rtt_ms": "",
+    "ping_samples": 0,
+    "backlog_bytes": 0,
+    "overlimits": 0,
+    "path": "A"
+  }
+]

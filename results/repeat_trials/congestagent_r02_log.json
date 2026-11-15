@@ -1,0 +1,272 @@
+[
+  {
+    "t": 0.01,
+    "path": "A",
+    "rtt_ms": 0.851,
+    "pred": 0,
+    "features": {}
+  },
+  {
+    "t": 1.32,
+    "path": "A",
+    "rtt_ms": 490.0,
+    "pred": 1,
+    "features": {
+      "offered_rate_mbps": 2.0274,
+      "traffic_packets": 146,
+      "avg_rtt_ms": 490.0,
+      "rtt_delta1": 489.149,
+      "rtt_delta2": 0.0,
+      "rtt_variance_w3": 59816.68605025,
+      "rate_delta1": 2.0274,
+      "rate_util_ratio": 1.0
+    }
+  },
+  {
+    "t": 2.44,
+    "path": "A",
+    "rtt_ms": 307.0,
+    "pred": 1,
+    "features": {
+      "offered_rate_mbps": 1.9987,
+      "traffic_packets": 223,
+      "avg_rtt_ms": 307.0,
+      "rtt_delta1": -183.0,
+      "rtt_delta2": -672.149,
+      "rtt_variance_w3": 40720.328266888886,
+      "rate_delta1": -0.02870000000000017,
+      "rate_util_ratio": 0.9858439380487323
+    }
+  },
+  {
+    "t": 3.24,
+    "path": "B",
+    "rtt_ms": 0.241,
+    "pred": 0,
+    "features": {}
+  },
+  {
+    "t": 4.05,
+    "path": "B",
+    "rtt_ms": 0.163,
+    "pred": 2,
+    "features": {
+      "offered_rate_mbps": 8.2374,
+      "traffic_packets": 557,
+      "avg_rtt_ms": 0.163,
+      "rtt_delta1": -0.07799999999999999,
+      "rtt_delta2": 0.0,
+      "rtt_variance_w3": 0.0015209999999999993,
+      "rate_delta1": 8.2374,
+      "rate_util_ratio": 1.0
+    }
+  },
+  {
+    "t": 4.86,
+    "path": "B",
+    "rtt_ms": 0.169,
+    "pred": 2,
+    "features": {
+      "offered_rate_mbps": 8.2253,
+      "traffic_packets": 558,
+      "avg_rtt_ms": 0.169,
+      "rtt_delta1": 0.006000000000000005,
+      "rtt_delta2": 0.08399999999999999,
+      "rtt_variance_w3": 0.0012559999999999995,
+      "rate_delta1": -0.012099999999998445,
+      "rate_util_ratio": 0.9985310899070097
+    }
+  },
+  {
+    "t": 5.66,
+    "path": "B",
+    "rtt_ms": 0.17,
+    "pred": 2,
+    "features": {
+      "offered_rate_mbps": 8.2289,
+      "traffic_packets": 559,
+      "avg_rtt_ms": 0.17,
+      "rtt_delta1": 0.0010000000000000009,
+      "rtt_delta2": -0.0050000000000000044,
+      "rtt_variance_w3": 9.555555555555572e-06,
+      "rate_delta1": 0.0035999999999987153,
+      "rate_util_ratio": 0.9989681210090563
+    }
+  },
+  {
+    "t": 6.47,
+    "path": "B",
+    "rtt_ms": 0.24,
+    "pred": 2,
+    "features": {
+      "offered_rate_mbps": 8.2422,
+      "traffic_packets": 559,
+      "avg_rtt_ms": 0.24,
+      "rtt_delta1": 0.06999999999999998,
+      "rtt_delta2": 0.06899999999999998,
+      "rtt_variance_w3": 0.0011046666666666661,
+      "rate_delta1": 0.013300000000000978,
+      "rate_util_ratio": 1.0
+    }
+  },
+  {
+    "t": 7.28,
+    "path": "B",
+    "rtt_ms": 0.188,
+    "pred": 2,
+    "features": {
+      "offered_rate_mbps": 8.2404,
+      "traffic_packets": 559,
+      "avg_rtt_ms": 0.188,
+      "rtt_delta1": -0.05199999999999999,
+      "rtt_delta2": -0.12199999999999997,
+      "rtt_variance_w3": 0.0008808888888888884,
+      "rate_delta1": -0.001800000000001134,
+      "rate_util_ratio": 0.9997816117056124
+    }
+  },
+  {
+    "t": 8.09,
+    "path": "B",
+    "rtt_ms": 0.173,
+    "pred": 2,
+    "features": {
+      "offered_rate_mbps": 8.2276,
+      "traffic_packets": 559,
+      "avg_rtt_ms": 0.173,
+      "rtt_delta1": -0.015000000000000013,
+      "rtt_delta2": 0.03699999999999998,
+      "rtt_variance_w3": 0.0008242222222222222,
+      "rate_delta1": -0.01279999999999859,
+      "rate_util_ratio": 0.9982286282788576
+    }
+  },
+  {
+    "t": 8.89,
+    "path": "B",
+    "rtt_ms": 0.184,
+    "pred": 2,
+    "features": {
+      "offered_rate_mbps": 8.2284,
+      "traffic_packets": 558,
+      "avg_rtt_ms": 0.184,
+      "rtt_delta1": 0.01100000000000001,
+      "rtt_delta2": 0.026000000000000023,
+      "rtt_variance_w3": 4.0222222222222295e-05,
+      "rate_delta1": 0.0007999999999999119,
+      "rate_util_ratio": 0.9983256897430298
+    }
+  },
+  {
+    "t": 9.7,
+    "path": "B",
+    "rtt_ms": 0.193,
+    "pred": 2,
+    "features": {
+      "offered_rate_mbps": 8.241,
+      "traffic_packets": 559,
+      "avg_rtt_ms": 0.193,
+      "rtt_delta1": 0.009000000000000008,
+      "rtt_delta2": -0.0020000000000000018,
+      "rtt_variance_w3": 6.688888888888901e-05,
+      "rate_delta1": 0.012599999999999056,
+      "rate_util_ratio": 0.9998544078037416
+    }
+  },
+  {
+    "t": 10.51,
+    "path": "B",
+    "rtt_ms": 0.214,
+    "pred": 2,
+    "features": {
+      "offered_rate_mbps": 8.2396,
+      "traffic_packets": 559,
+      "avg_rtt_ms": 0.214,
+      "rtt_delta1": 0.02099999999999999,
+      "rtt_delta2": 0.011999999999999983,
+      "rtt_variance_w3": 0.00015799999999999996,
+      "rate_delta1": -0.00140000000000029,
+      "rate_util_ratio": 0.9996845502414403
+    }
+  },
+  {
+    "t": 11.31,
+    "path": "B",
+    "rtt_ms": 0.225,
+    "pred": 2,
+    "features": {
+      "offered_rate_mbps": 8.2258,
+      "traffic_packets": 558,
+      "avg_rtt_ms": 0.225,
+      "rtt_delta1": 0.01100000000000001,
+      "rtt_delta2": -0.009999999999999981,
+      "rtt_variance_w3": 0.0001762222222222222,
+      "rate_delta1": -0.013799999999999812,
+      "rate_util_ratio": 0.99801023998447
+    }
+  },
+  {
+    "t": 12.12,
+    "path": "B",
+    "rtt_ms": 0.17,
+    "pred": 2,
+    "features": {
+      "offered_rate_mbps": 8.2241,
+      "traffic_packets": 558,
+      "avg_rtt_ms": 0.17,
+      "rtt_delta1": -0.05499999999999999,
+      "rtt_delta2": -0.066,
+      "rtt_variance_w3": 0.0005646666666666664,
+      "rate_delta1": -0.0016999999999995907,
+      "rate_util_ratio": 0.9978039843731042
+    }
+  },
+  {
+    "t": 12.93,
+    "path": "B",
+    "rtt_ms": 0.202,
+    "pred": 2,
+    "features": {
+      "offered_rate_mbps": 8.238,
+      "traffic_packets": 559,
+      "avg_rtt_ms": 0.202,
+      "rtt_delta1": 0.032,
+      "rtt_delta2": 0.087,
+      "rtt_variance_w3": 0.0005086666666666666,
+      "rate_delta1": 0.01389999999999958,
+      "rate_util_ratio": 0.9994904273130959
+    }
+  },
+  {
+    "t": 13.74,
+    "path": "B",
+    "rtt_ms": 0.15,
+    "pred": 2,
+    "features": {
+      "offered_rate_mbps": 8.2383,
+      "traffic_packets": 559,
+      "avg_rtt_ms": 0.15,
+      "rtt_delta1": -0.05200000000000002,
+      "rtt_delta2": -0.08400000000000002,
+      "rtt_variance_w3": 0.00045866666666666696,
+      "rate_delta1": 0.0003000000000010772,
+      "rate_util_ratio": 0.9995268253621606
+    }
+  },
+  {
+    "t": 14.56,
+    "path": "B",
+    "rtt_ms": 0.87,
+    "pred": 2,
+    "features": {
+      "offered_rate_mbps": 7.2362,
+      "traffic_packets": 498,
+      "avg_rtt_ms": 0.87,
+      "rtt_delta1": 0.72,
+      "rtt_delta2": 0.772,
+      "rtt_variance_w3": 0.10748088888888889,
+      "rate_delta1": -1.0021000000000004,
+      "rate_util_ratio": 0.8779452088034748
+    }
+  }
+]

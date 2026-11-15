@@ -1,0 +1,137 @@
+{
+  "started_at_epoch": 1794742219.1632204,
+  "trials_requested": 3,
+  "paired_congestion_offered_rates_mbps": [
+    7.6,
+    8.0,
+    8.4
+  ],
+  "degradation_loss_pct": 6.0,
+  "congestion_trials": [
+    {
+      "trial": 1,
+      "offered_mbps": 7.6,
+      "b1": {
+        "mode": "b1",
+        "switch_time_s": null,
+        "avg_rtt_ms": 293.71,
+        "n_samples": 14,
+        "final_path": "A"
+      },
+      "congestagent": {
+        "mode": "congestagent",
+        "switch_time_s": 2.45,
+        "avg_rtt_ms": 45.13,
+        "n_samples": 18,
+        "final_path": "B"
+      }
+    },
+    {
+      "trial": 2,
+      "offered_mbps": 8.0,
+      "b1": {
+        "mode": "b1",
+        "switch_time_s": null,
+        "avg_rtt_ms": 294.62,
+        "n_samples": 14,
+        "final_path": "A"
+      },
+      "congestagent": {
+        "mode": "congestagent",
+        "switch_time_s": 2.44,
+        "avg_rtt_ms": 44.52,
+        "n_samples": 18,
+        "final_path": "B"
+      }
+    },
+    {
+      "trial": 3,
+      "offered_mbps": 8.4,
+      "b1": {
+        "mode": "b1",
+        "switch_time_s": null,
+        "avg_rtt_ms": 295.97,
+        "n_samples": 14,
+        "final_path": "A"
+      },
+      "congestagent": {
+        "mode": "congestagent",
+        "switch_time_s": 2.43,
+        "avg_rtt_ms": 43.94,
+        "n_samples": 18,
+        "final_path": "B"
+      }
+    }
+  ],
+  "degradation_trials": [
+    {
+      "trial": 1,
+      "offered_mbps": 1.0,
+      "loss_pct": 6.0,
+      "switched": false,
+      "switch_time_s": null,
+      "prediction_counts": {
+        "0": 18,
+        "1": 0,
+        "2": 1
+      },
+      "samples": 19,
+      "prediction_log": "degtest_r01_log.json"
+    },
+    {
+      "trial": 2,
+      "offered_mbps": 1.0,
+      "loss_pct": 6.0,
+      "switched": false,
+      "switch_time_s": null,
+      "prediction_counts": {
+        "0": 16,
+        "1": 0,
+        "2": 2
+      },
+      "samples": 18,
+      "prediction_log": "degtest_r02_log.json"
+    },
+    {
+      "trial": 3,
+      "offered_mbps": 1.0,
+      "loss_pct": 6.0,
+      "switched": false,
+      "switch_time_s": null,
+      "prediction_counts": {
+        "0": 18,
+        "1": 0,
+        "2": 1
+      },
+      "samples": 19,
+      "prediction_log": "degtest_r03_log.json"
+    }
+  ],
+  "summary": {
+    "b1_avg_rtt_ms": {
+      "n": 3,
+      "mean": 294.7667,
+      "std_sample": 1.1371,
+      "min": 293.71,
+      "max": 295.97
+    },
+    "congestagent_avg_rtt_ms": {
+      "n": 3,
+      "mean": 44.53,
+      "std_sample": 0.5951,
+      "min": 43.94,
+      "max": 45.13
+    },
+    "congestagent_switch_time_s": {
+      "n": 3,
+      "mean": 2.44,
+      "std_sample": 0.01,
+      "min": 2.43,
+      "max": 2.45
+    },
+    "degradation_switches": 0,
+    "degradation_completed_trials": 3
+  },
+  "status": "complete",
+  "finished_at_epoch": 1794742389.2089233
+}

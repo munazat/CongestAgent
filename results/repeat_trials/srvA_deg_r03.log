@@ -1,0 +1,24 @@
+-----------------------------------------------------------
+Server listening on 5401 (test #1)
+-----------------------------------------------------------
+Accepted connection from 10.0.1.1, port 59546
+[  6] local 10.0.1.2 port 5401 connected to 10.0.1.1 port 39237
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  6]   0.00-1.00   sec   119 KBytes   973 Kbits/sec  0.083 ms  3/87 (3.4%)  
+[  6]   1.00-2.00   sec   113 KBytes   927 Kbits/sec  0.009 ms  6/86 (7%)  
+[  6]   2.00-3.00   sec   116 KBytes   950 Kbits/sec  0.004 ms  4/86 (4.7%)  
+[  6]   3.00-4.00   sec   113 KBytes   927 Kbits/sec  0.003 ms  6/86 (7%)  
+[  6]   4.00-5.00   sec   109 KBytes   892 Kbits/sec  0.004 ms  10/87 (11%)  
+[  6]   5.00-6.00   sec   116 KBytes   950 Kbits/sec  0.004 ms  4/86 (4.7%)  
+[  6]   6.00-7.00   sec   116 KBytes   950 Kbits/sec  0.004 ms  5/87 (5.7%)  
+[  6]   7.00-8.00   sec   119 KBytes   973 Kbits/sec  0.008 ms  2/86 (2.3%)  
+[  6]   8.00-9.00   sec   110 KBytes   903 Kbits/sec  0.006 ms  8/86 (9.3%)  
+[  6]   9.00-10.00  sec   117 KBytes   962 Kbits/sec  0.005 ms  4/87 (4.6%)  
+[  6]  10.00-11.00  sec   117 KBytes   962 Kbits/sec  0.005 ms  3/86 (3.5%)  
+[  6]  11.00-12.00  sec   113 KBytes   927 Kbits/sec  0.005 ms  6/86 (7%)  
+[  6]  12.00-13.00  sec   117 KBytes   962 Kbits/sec  0.011 ms  4/87 (4.6%)  
+[  6]  13.00-14.00  sec   112 KBytes   915 Kbits/sec  0.005 ms  7/86 (8.1%)  
+[  6]  14.00-15.00  sec   106 KBytes   869 Kbits/sec  0.003 ms  11/86 (13%)  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  6]   0.00-15.00  sec  1.67 MBytes   936 Kbits/sec  0.003 ms  83/1295 (6.4%)  receiver

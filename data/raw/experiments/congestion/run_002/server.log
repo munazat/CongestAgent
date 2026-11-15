@@ -1,0 +1,25 @@
+-----------------------------------------------------------
+Server listening on 5301 (test #1)
+-----------------------------------------------------------
+Accepted connection from 10.0.1.1, port 41608
+[  6] local 10.0.1.2 port 5301 connected to 10.0.1.1 port 40186
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  6]   0.00-1.00   sec   255 KBytes  2.08 Mbits/sec  7.066 ms  0/180 (0%)  
+[  6]   1.00-2.00   sec   252 KBytes  2.06 Mbits/sec  8.936 ms  0/178 (0%)  
+[  6]   2.00-3.00   sec   253 KBytes  2.07 Mbits/sec  11.365 ms  0/179 (0%)  
+[  6]   3.00-4.00   sec   252 KBytes  2.06 Mbits/sec  17.098 ms  0/178 (0%)  
+[  6]   4.00-5.00   sec   253 KBytes  2.07 Mbits/sec  6.512 ms  0/179 (0%)  
+[  6]   5.00-6.00   sec   253 KBytes  2.07 Mbits/sec  7.278 ms  0/179 (0%)  
+[  6]   6.00-7.00   sec   252 KBytes  2.06 Mbits/sec  8.941 ms  0/178 (0%)  
+[  6]   7.00-8.00   sec   252 KBytes  2.06 Mbits/sec  11.814 ms  0/178 (0%)  
+[  6]   8.00-9.00   sec   253 KBytes  2.07 Mbits/sec  16.904 ms  0/179 (0%)  
+[  6]   9.00-10.00  sec   252 KBytes  2.06 Mbits/sec  6.560 ms  0/178 (0%)  
+[  6]  10.00-11.00  sec   253 KBytes  2.07 Mbits/sec  7.390 ms  0/179 (0%)  
+[  6]  11.00-12.00  sec   252 KBytes  2.06 Mbits/sec  9.057 ms  0/178 (0%)  
+[  6]  12.00-13.00  sec   253 KBytes  2.07 Mbits/sec  11.887 ms  0/179 (0%)  
+[  6]  13.00-14.00  sec   253 KBytes  2.07 Mbits/sec  16.641 ms  0/179 (0%)  
+[  6]  14.00-15.00  sec   253 KBytes  2.07 Mbits/sec  6.520 ms  0/179 (0%)  
+[  6]  15.00-15.28  sec  69.3 KBytes  2.03 Mbits/sec  6.304 ms  0/49 (0%)  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  6]   0.00-15.28  sec  3.77 MBytes  2.07 Mbits/sec  6.304 ms  0/2729 (0%)  receiver

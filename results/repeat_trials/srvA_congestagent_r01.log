@@ -1,0 +1,10 @@
+-----------------------------------------------------------
+Server listening on 5401 (test #1)
+-----------------------------------------------------------
+Accepted connection from 10.0.1.1, port 50482
+[  6] local 10.0.1.2 port 5401 connected to 10.0.1.1 port 44075
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  6]   0.00-1.00   sec   239 KBytes  1.96 Mbits/sec  7.040 ms  0/169 (0%)  
+[  6]   1.00-2.00   sec   235 KBytes  1.92 Mbits/sec  11.146 ms  0/166 (0%)  
+[  6]   2.00-3.00   sec   238 KBytes  1.95 Mbits/sec  6.880 ms  0/168 (0%)  
+iperf3: the client has unexpectedly closed the connection
