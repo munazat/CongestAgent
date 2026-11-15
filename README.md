@@ -6,6 +6,7 @@ CongestAgent is a Mininet prototype that tests whether network telemetry can dis
 
 - **Dataset:** 179 one-second windows from 18 short collection runs: 60 normal, 60 congestion, and 59 degradation windows.
 - **Three-class classifier:** 1.00 precision, recall, and F1 for each class on 30 held-out windows (10 per class). The split holds out one run per scenario. This is a small evaluation and should not be presented as proof of general performance.
+- **Temporal-feature ablation:** Removing the four temporal/delta features kept Macro F1 at 1.00 on the same 30 held-out windows. This shows no measurable change on this split, not that temporal features cannot help on other data.
 - **Congestion routing comparison:** Three paired trials recorded mean sampled RTT of 294.77 ms (sample SD 1.14) for static B1 and 44.53 ms (sample SD 0.60) for CongestAgent, with mean decision-to-switch time of 2.44 s (sample SD 0.01).
 - **Degradation checks:** Three existing three-class trials had no congestion prediction streak or path change. The separate binary ablation has five archived trial records; all show no false reroute, with 17–19 observed prediction windows per trial.
 
@@ -22,7 +23,7 @@ results/
   classifier/            Held-out metrics, predictions, and training output
   figures/               RTT plots and held-out confusion matrix
   repeat_trials/         Three paired routing trials and three degradation checks
-  ablation/               Binary ablation summaries and per-trial prediction logs
+  ablation/               Binary and feature ablation summaries and logs
 reports/                  Experiment status, findings, and limitations
 src/congestagent/          Collection, training, plotting, and experiment scripts
 ```
@@ -55,6 +56,14 @@ From the repository root, these commands do not run Mininet:
 ```
 
 The metrics and per-window predictions are written to `results/classifier/`; figures are written to `results/figures/`.
+
+Run the temporal-feature ablation offline with:
+
+```bash
+./.venv/bin/python src/congestagent/run_feature_ablation.py
+```
+
+This compares the full feature set with a set that removes the temporal/delta features, using the same run-held-out split and classifier settings. The saved comparison is `results/ablation/feature_ablation_no_temporal.json`.
 
 ## Reproduce network experiments
 

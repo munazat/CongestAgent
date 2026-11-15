@@ -33,11 +33,21 @@ Interpretation: in these five tested runs, the binary model did not mistake the 
 
 The original three-class classifier's separate degradation check is in `results/repeat_trials/`: across three 6% packet-loss trials it had no congestion prediction streak or switch event, and at least one degradation prediction per trial.
 
+## Temporal-feature ablation
+
+Source: `src/congestagent/run_feature_ablation.py` and `results/ablation/feature_ablation_no_temporal.json`.
+
+The full eight-feature model and a reduced four-feature model were trained with the same Gradient Boosting settings and the same run-held-out split (149 training windows and 30 test windows). The reduced set removes `rtt_delta1`, `rtt_delta2`, `rtt_variance_w3`, and `rate_delta1`. Both variants achieved Macro F1 = 1.00, with identical 10/10 correct predictions in each class on this held-out split; the measured Macro F1 difference was 0.00.
+
+This ablation found no measurable contribution from those four temporal features on this dataset and split. It does not show that temporal features are generally useless: the test contains only 30 windows from one held-out run per class, and the class conditions are strongly separated. Treat this as a limited, neutral ablation result.
+
 ## Included figures
 
 - `results/figures/rtt_over_time.png`: one paired congestion trial with the observed switch point.
 - `results/figures/repeat_trial_rtt.png`: mean sampled RTT across the three paired trials with sample SD bars.
 - `results/figures/classifier_confusion_matrix.png`: held-out predictions for the three-class model.
+
+The temporal-feature comparison is tabulated in `results/ablation/feature_ablation_no_temporal.json`; it does not have a separate figure because both confusion matrices are identical.
 
 ## Remaining report work and scope limits
 
