@@ -15,7 +15,7 @@ These are prototype-scale observations. The fixed-RTT baseline's mean RTT was ab
 
 ## Data provenance
 
-The current classifier dataset (`data/processed/dataset_v2.csv`) contains 179 windows from 18 real Mininet collection runs using generated UDP traffic. These runs were collected in the later Claude-assisted workflow. They are not the roughly 1,800-row dataset described in the original partner ZIP; that earlier dataset is not the dataset used for the current classifier results. Ablation training and the temporal-feature comparison reuse the 179-window dataset and do not create new traffic samples. The fixed-threshold trial files are from a separate live Ubuntu run.
+The current classifier dataset (`data/processed/dataset_v2.csv`) contains 179 windows from 18 Mininet collection runs using generated UDP traffic. These runs are separate from the roughly 1,800-row dataset provided earlier; that earlier dataset was not used for the current classifier results. Ablation training and the temporal-feature comparison reuse the 179-window dataset and do not create new traffic samples. The fixed-threshold trial files are from a separate Ubuntu run.
 
 ## Repository contents
 
