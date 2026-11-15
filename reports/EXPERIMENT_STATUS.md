@@ -43,9 +43,11 @@ This ablation found no measurable contribution from those four temporal features
 
 ## Fixed-RTT-threshold baseline
 
-Implementation: `src/congestagent/repeat_rtt_threshold_baseline.py`. This is an additional, non-ML decision baseline that switches once from Path A to Path B after two consecutive ping RTT samples exceed 100 ms. The fixed threshold is set before its live trials. It was selected within the gap in the non-held-out training data (normal/degradation RTT no higher than about 1.37 ms; congestion RTT no lower than 245 ms), not tuned against the live baseline outcomes.
+Implementation: `src/congestagent/run_threshold_baseline.py`, driven by `src/congestagent/repeat_threshold_trials.py`. This is an additional, non-ML decision baseline that switches once from Path A to Path B after two consecutive ping RTT samples exceed a fixed 100 ms. It is configured for three congestion trials at the same offered rates as B1/CongestAgent (7.6, 8.0, and 8.4 Mbps), plus three 6% packet-loss checks for false switches.
 
-**Status: script prepared; live Mininet trials have not yet been run.** It is configured for three 15-second trials at 7.6, 8.0, and 8.4 Mbps, matching the offered rates, topology bandwidths, and duration in the saved B1/CongestAgent comparison. Once run, the summary and per-run telemetry/iperf logs will be written to `results/rtt_threshold_baseline/`. Until those files exist, no threshold-baseline performance result should be reported.
+The 100 ms threshold was fixed before the live trials based on the training portion of the existing run-level split: non-congestion RTT is at most about 1.37 ms and congestion RTT is at least 245 ms. It is not fitted to the new live-trial outcomes.
+
+**Status: scripts added; live Ubuntu/Mininet trials have not yet been run by the project team.** Run `sudo .venv/bin/python src/congestagent/repeat_threshold_trials.py`. Results are configured to go under `results/repeat_trials/`, with summary `threshold_trials_summary.json` and per-run files prefixed `threshold` or `degtest_threshold`. Until those files exist, no threshold-baseline performance result should be reported. The preview figures quoted in chat are not project-run artifacts and are not included as results.
 
 ## Included figures
 
