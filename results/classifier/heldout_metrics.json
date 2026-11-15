@@ -1,0 +1,91 @@
+{
+  "dataset": "data/processed/dataset_v2.csv",
+  "feature_columns": [
+    "offered_rate_mbps",
+    "traffic_packets",
+    "avg_rtt_ms",
+    "rtt_delta1",
+    "rtt_delta2",
+    "rtt_variance_w3",
+    "rate_delta1",
+    "rate_util_ratio"
+  ],
+  "split": "held-out runs, grouped by scenario; scaler fit only on training rows",
+  "train_rows": 149,
+  "test_rows": 30,
+  "held_out_runs": [
+    {
+      "scenario": "congestion",
+      "run_id": "run_001"
+    },
+    {
+      "scenario": "degradation",
+      "run_id": "run_004"
+    },
+    {
+      "scenario": "normal",
+      "run_id": "run_005"
+    }
+  ],
+  "macro_f1": 1.0,
+  "classification_report": {
+    "normal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "congestion": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "degradation": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 30.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 30.0
+    }
+  },
+  "confusion_matrix_labels_0_1_2": [
+    [
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      10,
+      0
+    ],
+    [
+      0,
+      0,
+      10
+    ]
+  ],
+  "feature_importances": {
+    "offered_rate_mbps": 0.2216265544352632,
+    "traffic_packets": 0.2816429128859817,
+    "avg_rtt_ms": 0.44528798125060354,
+    "rtt_delta1": 1.0393895600223127e-05,
+    "rtt_delta2": 0.0006085038090507066,
+    "rtt_variance_w3": 0.0027000441573885713,
+    "rate_delta1": 0.00014184566812813965,
+    "rate_util_ratio": 0.04798176389798382
+  }
+}

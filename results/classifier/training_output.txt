@@ -1,0 +1,26 @@
+Train rows: 149  Test rows: 30
+Test runs held out: [('congestion', 'run_001'), ('degradation', 'run_004'), ('normal', 'run_005')]
+
+=== Classification report (held-out runs, never seen in training) ===
+              precision    recall  f1-score   support
+
+      normal       1.00      1.00      1.00        10
+  congestion       1.00      1.00      1.00        10
+ degradation       1.00      1.00      1.00        10
+
+    accuracy                           1.00        30
+   macro avg       1.00      1.00      1.00        30
+weighted avg       1.00      1.00      1.00        30
+
+Macro F1: 1.0
+
+=== Feature importances ===
+  avg_rtt_ms: 0.4453
+  traffic_packets: 0.2816
+  offered_rate_mbps: 0.2216
+  rate_util_ratio: 0.0480
+  rtt_variance_w3: 0.0027
+  rtt_delta2: 0.0006
+  rate_delta1: 0.0001
+  rtt_delta1: 0.0000
+Saved held-out metrics and predictions to /home/munaza-tariq/CongestAgent/results/classifier

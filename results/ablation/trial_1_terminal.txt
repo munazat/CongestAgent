@@ -1,0 +1,29 @@
+Predictions over run: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+False reroute triggered? NO - correct
+{
+  "ablation": "binary normal-vs-congestion; degradation class excluded from training",
+  "training_rows": 120,
+  "training_class_counts": {
+    "0": 60,
+    "1": 60
+  },
+  "model_classes": [
+    0,
+    1
+  ],
+  "test_condition": {
+    "scenario": "degradation",
+    "offered_mbps": 1.0,
+    "loss_pct": 6.0
+  },
+  "test_samples": 18,
+  "prediction_counts": {
+    "0": 18,
+    "1": 0
+  },
+  "false_reroute": false,
+  "prediction_log": "degtest_binary_no_degradation_log.json",
+  "model_file": "perception_model_binary_ablation.joblib",
+  "interpretation_note": "One live ablation trial; report its observed outcome without generalizing from a single run."
+}
+Saved ablation result: /home/munaza-tariq/CongestAgent/results/ablation/ablation_binary_no_degradation.json
