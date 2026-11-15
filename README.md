@@ -23,6 +23,7 @@ results/
   classifier/            Held-out metrics, predictions, and training output
   figures/               RTT plots and held-out confusion matrix
   repeat_trials/         Three paired routing trials and three degradation checks
+  rtt_threshold_baseline/ Fixed-RTT baseline outputs (created when run)
   ablation/               Binary and feature ablation summaries and logs
 reports/                  Experiment status, findings, and limitations
 src/congestagent/          Collection, training, plotting, and experiment scripts
@@ -72,9 +73,12 @@ Live Mininet commands require `sudo`:
 ```bash
 sudo .venv/bin/python src/congestagent/repeat_trials.py
 sudo .venv/bin/python src/congestagent/run_ablation.py
+sudo .venv/bin/python src/congestagent/repeat_rtt_threshold_baseline.py
 ```
 
-The ablation writes a separate binary model under `models/` and its result files under `results/ablation/`. It leaves the three-class model unchanged. Data collection can be run with `sudo .venv/bin/python src/congestagent/batch_collect.py 6`; this writes into existing run-ID folders, so back up the current raw data before collecting again.
+The fixed-RTT baseline uses no classifier for its decision: it switches once after two consecutive ping RTT samples exceed the preselected 100 ms threshold. It runs three 15-second trials at the same offered rates as the saved B1/CongestAgent comparison (7.6, 8.0, and 8.4 Mbps), with the same 2 Mbps Path A and 10 Mbps Path B. Its summary and per-run traces are written to `results/rtt_threshold_baseline/`.
+
+The no-degradation-class ablation writes a separate binary model under `models/` and its result files under `results/ablation/`. It leaves the three-class model unchanged. Data collection can be run with `sudo .venv/bin/python src/congestagent/batch_collect.py 6`; this writes into existing run-ID folders, so back up the current raw data before collecting again.
 
 ## Interpretation and limits
 

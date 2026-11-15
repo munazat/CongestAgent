@@ -41,6 +41,12 @@ The full eight-feature model and a reduced four-feature model were trained with 
 
 This ablation found no measurable contribution from those four temporal features on this dataset and split. It does not show that temporal features are generally useless: the test contains only 30 windows from one held-out run per class, and the class conditions are strongly separated. Treat this as a limited, neutral ablation result.
 
+## Fixed-RTT-threshold baseline
+
+Implementation: `src/congestagent/repeat_rtt_threshold_baseline.py`. This is an additional, non-ML decision baseline that switches once from Path A to Path B after two consecutive ping RTT samples exceed 100 ms. The fixed threshold is set before its live trials. It was selected within the gap in the non-held-out training data (normal/degradation RTT no higher than about 1.37 ms; congestion RTT no lower than 245 ms), not tuned against the live baseline outcomes.
+
+**Status: script prepared; live Mininet trials have not yet been run.** It is configured for three 15-second trials at 7.6, 8.0, and 8.4 Mbps, matching the offered rates, topology bandwidths, and duration in the saved B1/CongestAgent comparison. Once run, the summary and per-run telemetry/iperf logs will be written to `results/rtt_threshold_baseline/`. Until those files exist, no threshold-baseline performance result should be reported.
+
 ## Included figures
 
 - `results/figures/rtt_over_time.png`: one paired congestion trial with the observed switch point.
@@ -52,5 +58,6 @@ The temporal-feature comparison is tabulated in `results/ablation/feature_ablati
 ## Remaining report work and scope limits
 
 - Complete the Phase 3 write-up and map each claim to the assignment rubric and the evidence files above.
+- Run the fixed-RTT-threshold baseline and add its observed output before claiming the second live baseline comparison is complete.
 - Clearly separate implemented prototype behavior from broader planned system claims.
 - The current prototype does not evaluate a full NSFNET SDN controller, ongoing-flow OpenFlow migration, TCP CUBIC/BBR fairness, PPO/DQN baselines, or OpenFlow control overhead. Confirm whether the assignment requires any of these; if required, they remain unimplemented and must not be described as completed.
