@@ -1,3 +1,7 @@
+<img src="docs/card.svg" width="100%" alt="CongestAgent: spots a jammed network link and moves traffic to a free path in about 2.4 s. Lab test, 3 trials.">
+
+**Tells a jammed network link from a lossy one, and moves traffic only when moving helps.**
+
 # CongestAgent
 
 CongestAgent is a Mininet prototype that tests whether network telemetry can distinguish queue congestion from packet-loss degradation before a path-change decision. This repository includes the experiment code, the collected data, trained model artifacts, repeat-trial outputs, ablation evidence, and report figures.
